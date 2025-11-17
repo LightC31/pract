@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: #ff9800;
+  color: #fff;
+  padding: 1rem;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+header nav ul li {
+  margin: 0 1rem;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.joke-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin: 1rem auto;
+  padding: 1rem;
+  max-width: 600px;
+  display: none;
+  transition: transform 0.3s ease;
+}
+
+.joke-card:hover {
+  transform: scale(1.02);
+}
+
+.joke-card h2 {
+  color: #ff9800;
+  margin-bottom: 0.5rem;
+}
+
+.joke-card p {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+#next-joke {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: #ff9800;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#next-joke:hover {
+  background: #e68a00;
+}
+
+@media (max-width: 600px) {
+  header nav ul {
+    flex-direction: column;
+  }
+
+  .joke-card {
+    margin: 1rem;
+    padding: 1rem;
+  }
+}
